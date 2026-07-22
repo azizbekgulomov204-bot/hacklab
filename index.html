@@ -1,0 +1,979 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>HackLab | Learn Cyber Security</title>
+
+    <meta name="description"
+          content="HackLab - Interactive Cyber Security Learning Platform">
+
+    <link rel="icon"
+          href="assets/images/logo.png">
+
+    <!-- Google Font -->
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700;800&family=Share+Tech+Mono&display=swap"
+          rel="stylesheet">
+
+    <!-- Remix Icons -->
+    <link rel="stylesheet"
+          href="https://cdn.jsdelivr.net/npm/remixicon/fonts/remixicon.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet"
+          href="./ww.css">
+
+</head>
+
+<body>
+
+<!--========================
+        LOADER
+=========================-->
+
+<div id="loader">
+
+    <div class="loader-box">
+
+        <h1>HACKLAB</h1>
+
+        <p id="loading-text">
+
+            Initializing System...
+
+        </p>
+
+        <div class="loading-bar">
+
+            <span></span>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!--========================
+     MATRIX BACKGROUND
+=========================-->
+
+<canvas id="matrix"></canvas>
+
+<div class="background-overlay"></div>
+
+<!--========================
+        HEADER
+=========================-->
+
+<header>
+
+    <div class="logo">
+
+        <i class="ri-terminal-box-fill"></i>
+
+        <span>HackLab</span>
+
+    </div>
+
+    <nav>
+
+        <a href="#home">Home</a>
+
+        <a href="#learn">Learn</a>
+
+        <a href="#terminal">Terminal</a>
+
+        <a href="#missions">Missions</a>
+
+        <a href="#contact">Contact</a>
+
+    </nav>
+
+    <button class="enter-btn">
+
+        ENTER LAB
+
+    </button>
+
+</header>
+
+<!--========================
+        HERO
+=========================-->
+
+<section id="home" class="hero">
+
+    <div class="hero-left">
+
+        <span class="cyber-text">
+
+            CYBER SECURITY PLATFORM
+
+        </span>
+
+        <h1>
+
+            Learn.<br>
+
+            Practice.<br>
+
+            Explore.
+
+        </h1>
+
+        <p>
+
+            Experience cyber security concepts through interactive demonstrations,
+            terminal simulations and visual learning.
+
+        </p>
+
+        <div class="hero-buttons">
+
+            <button class="btn">
+
+                Start Learning
+
+            </button>
+
+            <button class="btn-outline">
+
+                Explore Lab
+
+            </button>
+
+        </div>
+
+    </div>
+
+    <div class="hero-right">
+
+        <!-- Hacker Image -->
+
+        <img src="./img/1.jpg"
+             alt="Cyber Hacker">
+
+    </div>
+
+</section>
+
+<!--========================
+      MINI TERMINAL
+=========================-->
+
+<section id="terminal">
+
+<div class="terminal">
+
+<div class="terminal-top">
+
+<span class="red"></span>
+
+<span class="yellow"></span>
+
+<span class="green"></span>
+
+</div>
+
+<div class="terminal-body">
+
+<p>
+
+<span class="green-text">
+
+root@hacklab
+
+</span>
+
+:
+
+~
+
+$
+
+<span class="typing">
+
+help
+
+</span>
+
+</p>
+
+<div id="terminal-output">
+
+Welcome to HackLab.
+
+Type help to begin...
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!--========================
+        LEARNING LAB
+=========================-->
+
+<section id="learn" class="learn">
+
+    <div class="section-title">
+
+        <span>// Learning Modules</span>
+
+        <h2>Interactive Cyber Learning</h2>
+
+    </div>
+
+    <div class="learn-grid">
+
+        <div class="learn-card">
+
+            <i class="ri-terminal-box-line"></i>
+
+            <h3>Linux</h3>
+
+            <p>
+                Learn the most common Linux commands through interactive examples.
+            </p>
+
+        </div>
+
+        <div class="learn-card">
+
+            <i class="ri-router-line"></i>
+
+            <h3>Networking</h3>
+
+            <p>
+                Understand IP Address, DNS, Router and basic networking concepts.
+            </p>
+
+        </div>
+
+        <div class="learn-card">
+
+            <i class="ri-lock-password-line"></i>
+
+            <h3>Password Security</h3>
+
+            <p>
+                Generate strong demo passwords and learn password safety.
+            </p>
+
+        </div>
+
+        <div class="learn-card">
+
+            <i class="ri-bug-line"></i>
+
+            <h3>Cyber Basics</h3>
+
+            <p>
+                Learn cyber security concepts with safe demonstrations.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!--========================
+      INTERACTIVE LAB
+=========================-->
+
+<section class="lab">
+
+    <div class="section-title">
+
+        <span>// Interactive Lab</span>
+
+        <h2>Try Demo Commands</h2>
+
+    </div>
+
+    <div class="lab-grid">
+
+        <button class="lab-btn">
+
+            Password Generator
+
+        </button>
+
+        <button class="lab-btn">
+
+            Network Scan
+
+        </button>
+
+        <button class="lab-btn">
+
+            Linux Commands
+
+        </button>
+
+        <button class="lab-btn">
+
+            Security Quiz
+
+        </button>
+
+        <button class="lab-btn">
+
+            Demo Terminal
+
+        </button>
+
+        <button class="lab-btn">
+
+            Learn HTML
+
+        </button>
+
+    </div>
+
+</section>
+
+<!--========================
+        SYSTEM STATUS
+=========================-->
+
+<section class="status">
+
+    <div class="status-card">
+
+        <h3>System</h3>
+
+        <span class="online">ONLINE</span>
+
+    </div>
+
+    <div class="status-card">
+
+        <h3>Firewall</h3>
+
+        <span class="active">ACTIVE</span>
+
+    </div>
+
+    <div class="status-card">
+
+        <h3>Encryption</h3>
+
+        <span class="secure">AES-256</span>
+
+    </div>
+
+    <div class="status-card">
+
+        <h3>Learning Mode</h3>
+
+        <span class="learning">ENABLED</span>
+
+    </div>
+
+</section>
+
+<!--========================
+      CYBER MISSIONS
+=========================-->
+
+<section id="missions" class="missions">
+
+    <div class="section-title">
+
+        <span>// Mission Board</span>
+
+        <h2>Complete Your Missions</h2>
+
+    </div>
+
+    <div class="mission-board">
+
+        <div class="mission">
+
+            <i class="ri-checkbox-circle-line"></i>
+
+            Learn Linux Basics
+
+        </div>
+
+        <div class="mission">
+
+            <i class="ri-checkbox-circle-line"></i>
+
+            Generate Demo Password
+
+        </div>
+
+        <div class="mission">
+
+            <i class="ri-checkbox-circle-line"></i>
+
+            Complete Security Quiz
+
+        </div>
+
+        <div class="mission">
+
+            <i class="ri-checkbox-circle-line"></i>
+
+            Explore Terminal
+
+        </div>
+
+        <div class="mission">
+
+            <i class="ri-checkbox-circle-line"></i>
+
+            Finish All Lessons
+
+        </div>
+
+    </div>
+
+</section>
+
+<!--========================
+        PLAYER PROFILE
+=========================-->
+
+<section class="player">
+
+    <div class="section-title">
+
+        <span>// Player Status</span>
+
+        <h2>Your Cyber Journey</h2>
+
+    </div>
+
+    <div class="player-grid">
+
+        <div class="player-card">
+
+            <h3>Current Level</h3>
+
+            <h1>LEVEL 01</h1>
+
+            <p>Cyber Beginner</p>
+
+        </div>
+
+        <div class="player-card">
+
+            <h3>Experience</h3>
+
+            <div class="xp-bar">
+
+                <span></span>
+
+            </div>
+
+            <p>20 / 100 XP</p>
+
+        </div>
+
+        <div class="player-card">
+
+            <h3>Completed Missions</h3>
+
+            <h1>05</h1>
+
+            <p>Keep Learning...</p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!--========================
+        FEATURED TOOLS
+=========================-->
+
+<section class="tools">
+
+    <div class="section-title">
+
+        <span>// Learning Tools</span>
+
+        <h2>Interactive Demonstrations</h2>
+
+    </div>
+
+    <div class="tool-grid">
+
+        <div class="tool-card">
+
+            <i class="ri-key-2-line"></i>
+
+            <h3>Password Generator</h3>
+
+            <p>Create strong example passwords.</p>
+
+            <button class="tool-btn">
+
+                Open Demo
+
+            </button>
+
+        </div>
+
+        <div class="tool-card">
+
+            <i class="ri-radar-line"></i>
+
+            <h3>Port Scanner</h3>
+
+            <p>Safe scanning simulation.</p>
+
+            <button class="tool-btn">
+
+                Open Demo
+
+            </button>
+
+        </div>
+
+        <div class="tool-card">
+
+            <i class="ri-terminal-box-line"></i>
+
+            <h3>Linux Terminal</h3>
+
+            <p>Practice common Linux commands.</p>
+
+            <button class="tool-btn">
+
+                Open Demo
+
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!--========================
+        CYBER ARTICLES
+=========================-->
+
+<section class="articles">
+
+    <div class="section-title">
+
+        <span>// Knowledge Base</span>
+
+        <h2>Latest Learning Topics</h2>
+
+    </div>
+
+    <div class="article-grid">
+
+        <article class="article-card">
+
+            <span>Networking</span>
+
+            <h3>What is an IP Address?</h3>
+
+            <p>
+
+                Learn how devices communicate over a network.
+
+            </p>
+
+        </article>
+
+        <article class="article-card">
+
+            <span>Linux</span>
+
+            <h3>Top 10 Linux Commands</h3>
+
+            <p>
+
+                Master the commands every beginner should know.
+
+            </p>
+
+        </article>
+
+        <article class="article-card">
+
+            <span>Security</span>
+
+            <h3>Create Strong Passwords</h3>
+
+            <p>
+
+                Understand how secure passwords are created.
+
+            </p>
+
+        </article>
+
+    </div>
+
+</section>
+
+<!--========================
+        CYBER GALLERY
+=========================-->
+
+<section class="gallery">
+
+    <div class="section-title">
+
+        <span>// Gallery</span>
+
+        <h2>Cyber Workspace</h2>
+
+    </div>
+
+    <div class="gallery-grid">
+
+        <img src="./img/2.jpg"
+             alt="Gallery Image">
+
+        <img src="./img/3.jpg"
+             alt="Gallery Image">
+
+        <img src="./img/4.jpg"
+             alt="Gallery Image">
+
+        <img src="./img/5.jpg"
+             alt="Gallery Image">
+
+    </div>
+
+</section>
+
+<!--========================
+        FEATURED SETUP
+=========================-->
+
+<section class="setup">
+
+    <div class="section-title">
+
+        <span>// Hacker Workspace</span>
+
+        <h2>Inside The Lab</h2>
+
+    </div>
+
+    <div class="setup-container">
+
+        <div class="setup-image">
+
+            <img src="./img/6.jpg"
+                 alt="Hacker Setup">
+
+            <div class="scan-line"></div>
+
+            <div class="monitor-overlay">
+
+                <h3>SYSTEM STATUS</h3>
+
+                <p>CPU : 23%</p>
+
+                <p>RAM : 41%</p>
+
+                <p>NETWORK : ACTIVE</p>
+
+                <p>FIREWALL : ENABLED</p>
+
+                <p>STATUS : ONLINE</p>
+
+            </div>
+
+        </div>
+
+        <div class="setup-info">
+
+            <h3>Cyber Workspace</h3>
+
+            <p>
+
+                Explore a modern hacker-inspired workspace with interactive
+                visual effects, terminal simulations and educational demos.
+
+            </p>
+
+            <div class="setup-stats">
+
+                <div>
+
+                    <h4>12+</h4>
+
+                    <span>Lessons</span>
+
+                </div>
+
+                <div>
+
+                    <h4>25+</h4>
+
+                    <span>Commands</span>
+
+                </div>
+
+                <div>
+
+                    <h4>100%</h4>
+
+                    <span>Educational</span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!--========================
+        TIMELINE
+=========================-->
+
+<section class="timeline">
+
+    <div class="section-title">
+
+        <span>// Learning Path</span>
+
+        <h2>Your Cyber Roadmap</h2>
+
+    </div>
+
+    <div class="timeline-box">
+
+        <div class="timeline-item">
+
+            <span>01</span>
+
+            <h3>Linux Basics</h3>
+
+            <p>Learn essential terminal commands.</p>
+
+        </div>
+
+        <div class="timeline-item">
+
+            <span>02</span>
+
+            <h3>Networking</h3>
+
+            <p>Understand IP, DNS and routing.</p>
+
+        </div>
+
+        <div class="timeline-item">
+
+            <span>03</span>
+
+            <h3>Web Security</h3>
+
+            <p>Learn safe coding practices.</p>
+
+        </div>
+
+        <div class="timeline-item">
+
+            <span>04</span>
+
+            <h3>Practice Lab</h3>
+
+            <p>Interactive demonstrations and quizzes.</p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!--========================
+        SYSTEM LOG
+=========================-->
+
+<section class="system-log">
+
+    <div class="section-title">
+
+        <span>// Live Console</span>
+
+        <h2>System Activity</h2>
+
+    </div>
+
+    <div class="log-window">
+
+<pre>
+[INFO] HackLab Initialized...
+[INFO] Matrix Engine Running...
+[INFO] Firewall Active...
+[INFO] Learning Mode Enabled...
+[INFO] Welcome Student...
+</pre>
+
+    </div>
+
+</section>
+
+<!--========================
+        CONTACT
+=========================-->
+
+<section id="contact" class="contact">
+
+    <div class="section-title">
+
+        <span>// Contact</span>
+
+        <h2>Let's Connect</h2>
+
+    </div>
+
+    <div class="contact-container">
+
+        <div class="contact-info">
+
+            <h3>HackLab Community</h3>
+
+            <p>
+
+                Thank you for visiting HackLab.
+                This project was built to help beginners learn
+                cyber security concepts through interactive and
+                educational demonstrations.
+
+            </p>
+
+            <div class="contact-links">
+
+                <a href="#">
+                    <i class="ri-github-fill"></i>
+                    GitHub
+                </a>
+
+                <a href="#">
+                    <i class="ri-telegram-fill"></i>
+                    Telegram
+                </a>
+
+                <a href="#">
+                    <i class="ri-discord-fill"></i>
+                    Discord
+                </a>
+
+                <a href="mailto:example@email.com">
+                    <i class="ri-mail-fill"></i>
+                    Email
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="contact-form">
+
+            <form>
+
+                <input
+                    type="text"
+                    placeholder="Your Name"
+                    required>
+
+                <input
+                    type="email"
+                    placeholder="Your Email"
+                    required>
+
+                <textarea
+                    rows="6"
+                    placeholder="Your Message"></textarea>
+
+                <button type="submit">
+
+                    Send Message
+
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!--========================
+        FOOTER
+=========================-->
+
+<footer>
+
+    <h2>HackLab</h2>
+
+    <p>
+
+        Learn • Practice • Stay Ethical
+
+    </p>
+
+    <small>
+
+        © 2026 HackLab.
+        Educational Project.
+
+    </small>
+
+</footer>
+
+<!--========================
+        SCROLL TOP
+=========================-->
+
+<button id="scrollTop">
+
+    <i class="ri-arrow-up-line"></i>
+
+</button>
+
+<!--========================
+        CUSTOM CURSOR
+=========================-->
+
+<div class="cursor"></div>
+
+<div class="cursor-blur"></div>
+
+<!--========================
+        JAVASCRIPT
+=========================-->
+
+<script src="assets/js/script.js"></script>
+
+</body>
+</html>
+
+<script src="./app.js"></script>
